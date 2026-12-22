@@ -1,6 +1,5 @@
 # Direct runtime dependencies. Regenerate requirements.txt with uv pip compile.
 fastapi==0.141.1
-orjson==3.11.6
 pydantic==2.13.4
 pydantic-settings==2.1.0
 uvicorn==0.30.6
