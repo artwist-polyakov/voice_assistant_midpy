@@ -4,7 +4,6 @@ from api.v1 import feedback, questions
 from core.logger import LOGGING
 from core.settings import get_settings
 from fastapi import FastAPI
-from fastapi.responses import ORJSONResponse
 from middlewares.logging_middleware import LoggingMiddleware
 
 settings = get_settings()
@@ -18,7 +17,6 @@ app = FastAPI(
     title=settings.api_name,
     docs_url='/api/openapi',
     openapi_url='/api/openapi.json',
-    default_response_class=ORJSONResponse
 )
 
 app.add_middleware(LoggingMiddleware)

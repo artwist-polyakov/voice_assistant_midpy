@@ -3,7 +3,6 @@ import uvicorn
 from api import webhook
 from core.settings import get_settings
 from fastapi import FastAPI
-from fastapi.responses import ORJSONResponse
 from middlewares.logging_middleware import LoggingMiddleware
 
 settings = get_settings()
@@ -15,7 +14,6 @@ sentry_sdk.init(
 
 app = FastAPI(
     title=settings.api_name,
-    default_response_class=ORJSONResponse
 )
 
 app.add_middleware(LoggingMiddleware)

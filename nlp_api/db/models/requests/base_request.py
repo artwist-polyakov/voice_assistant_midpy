@@ -1,5 +1,5 @@
-from core.base_orjson_model import BaseORJSONModel
+from pydantic import BaseModel
 
 
-class BaseRequest(BaseORJSONModel):
+class BaseRequest(BaseModel):
     pass
